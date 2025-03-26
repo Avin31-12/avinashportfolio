@@ -13,7 +13,7 @@ const HeroPic = () => {
     >
       <img
         src="../../public/images/vani.png"
-        alt="Abdelrahman Qassem"
+        alt="AvinashPandey"
         className="max-h-[450px] w-auto"
       />
 
